@@ -1,0 +1,8 @@
+id,full_name,registration_date,email,age
+1,Badr Ejjably,2026-03-01,badr@example.com,22
+2, Alice Smith ,02/15/2026,alice@test.com,
+3,john doe,2026.03.10,,25
+4,  Sarah Connor,2026/03/12,sarah@skynet.com,thirty
+5,moussa traore,12-03-2026,moussa@mail.com,28
+6,Alex Vance,,alexv@web.com,31
+7,  BOB MARLEY,2026-03-20,bob@music,
